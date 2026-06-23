@@ -1,0 +1,244 @@
+/* Configuración General con los colores de los Lakers */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #111; /* Fondo oscuro para resaltar */
+    color: #f4f4f4;
+}
+
+/* Encabezado y Navegación (Púrpura y Oro) */
+header {
+    background: #552583; /* Púrpura Lakers */
+    color: #ffffff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    border-bottom: 4px solid #FDB927; /* Oro Lakers */
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+nav .logo a {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: #FDB927; /* Oro Lakers */
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #FDB927;
+}
+
+/* Contenedor Principal */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    min-height: 70vh;
+}
+
+/* Tarjetas de las Entradas del Blog */
+.blog-card {
+    background: #1e1e1e;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #333;
+}
+
+@media(min-width: 768px) {
+    .blog-card {
+        flex-direction: row;
+    }
+    .blog-img {
+        width: 40%;
+        object-fit: cover;
+    }
+    .blog-content {
+        width: 60%;
+    }
+}
+
+.blog-img {
+    width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 25px;
+}
+
+.blog-content h2 {
+    margin-top: 0;
+    color: #FDB927; /* Oro Lakers */
+}
+
+.meta-date {
+    font-size: 0.85rem;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.btn-leer {
+    display: inline-block;
+    margin-top: 15px;
+    color: #FDB927;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.btn-leer:hover {
+    color: #fff;
+}
+
+/* Estilos para Lectura Completa de Artículos */
+.articulo-completo {
+    background: #1e1e1e;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    border: 1px solid #333;
+}
+
+.articulo-completo h1 {
+    color: #FDB927;
+}
+
+.articulo-completo h3 {
+    color: #fff;
+    border-left: 4px solid #552583;
+    padding-left: 10px;
+}
+
+.img-principal {
+    width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    border: 2px solid #552583;
+}
+
+.articulo-completo p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+.articulo-completo ul {
+    padding-left: 20px;
+}
+
+.articulo-completo ul li {
+    margin-bottom: 10px;
+}
+
+/* Sección y Formulario de Contacto (Fan Club) */
+.contacto-container {
+    background: #1e1e1e;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid #552583;
+}
+
+.contacto-container h2 {
+    color: #FDB927;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #444;
+    background-color: #2b2b2b;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: #FDB927;
+    outline: none;
+}
+
+.btn-enviar {
+    background: #552583;
+    color: #fff;
+    padding: 12px 24px;
+    border: 1px solid #FDB927;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    text-transform: uppercase;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-enviar:hover {
+    background: #FDB927;
+    color: #552583;
+}
+
+/* Pie de página */
+footer {
+    background: #552583;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 4px solid #FDB927;
+}
